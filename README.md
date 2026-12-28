@@ -1,2 +1,5 @@
-# metal-cutting-atlas
-Metal cutting reference atlas by Stankotorg
+# Атлас резки металла
+
+Автор: Камышенко Андрей Владимирович, ООО «Станкоторг». Обновлено 28.12.2026.
+
+Статический интерактивный справочник. Откройте index.html в браузере. Для StackBlitz создайте статический HTML/CSS/JS-проект и перенесите index.html, style.css и script.js.
